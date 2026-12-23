@@ -2,7 +2,7 @@
 
 **CLI that merges heterogeneous CSV/JSON sources into a normalized relational schema using AI‑suggested mappings, for data analysts.**
 
-<!-- THE PROBLEM: 2-3 concrete lines on the annoying thing this removes. -->
+**The problem:** Analysts waste hours every week cleaning and joining messy, disparate CSV and JSON files with overlapping entities, inconsistent column names, and mismatched types. DataMosaic automates schema discovery and consolidation so you can skip the tedious manual mapping and query your data immediately.
 
 ## Example
 
